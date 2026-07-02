@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // page-flip mutates the DOM; Strict Mode's double-mount breaks re-initialization.
+  reactStrictMode: false,
+  devIndicators: false,
 };
 
 export default nextConfig;
